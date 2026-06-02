@@ -1,100 +1,76 @@
-import React from 'react'
+import React, { useState } from 'react'
+
+const faqItems = [
+  {
+    question: 'How do I book a train ticket?',
+    answer: 'Search your journey, choose seats, and complete payment online. We provide clear availability and seat options for all major routes.',
+  },
+  {
+    question: 'Can I cancel or modify my booking?',
+    answer: 'Yes. Cancellation and modification policies vary by provider, and our booking summary will display all applicable fees before you confirm.',
+  },
+  {
+    question: 'What payment methods do you accept?',
+    answer: 'We accept credit/debit cards, net banking, UPI, and popular digital wallets to make payments easy and secure.',
+  },
+  {
+    question: 'How do I choose the best hotel for my stay?',
+    answer: 'Filter hotels by price, rating, location, and amenities, then compare customer reviews to find the best fit for your trip.',
+  },
+  {
+    question: 'Are there any discounts or offers available?',
+    answer: 'Yes, seasonal offers and bundle deals are updated frequently. Check the homepage for current promotions and exclusive discounts.',
+  },
+  {
+    question: 'How do I book a cab?',
+    answer: 'Enter your pickup location and destination, select a vehicle type, and confirm your booking to get instant ride options.',
+  },
+  {
+    question: 'Is my personal information secure?',
+    answer: 'Absolutely. We use encrypted payment and account systems to protect your data and ensure secure transactions.',
+  },
+  {
+    question: 'Can I book multiple services in one go?',
+    answer: 'Yes, our platform supports bundle bookings so you can arrange flights, hotels, and cabs together for more convenience.',
+  },
+]
 
 const QuestionHero = () => {
+  const [openIndex, setOpenIndex] = useState(null)
+
   return (
-    <>
-      <div className='w-screen h-screen   bg-gray-300'>
-        <div className=' h-[15%] w-full flex flex-col justify-center items-center '>
-          <h1 className='text-black text-4xl mt-15'>Question</h1>
-          <h3 className='text-black text-1xl '>Find the answers of the most asked questions</h3>
+    <section className='bg-slate-900 py-20 text-slate-100'>
+      <div className='mx-auto max-w-6xl px-5'>
+        <div className='mb-10 space-y-3 text-center'>
+          <p className='text-sm uppercase tracking-[0.3em] text-cyan-300'>FAQs</p>
+          <h2 className='text-4xl font-semibold sm:text-5xl'>Answers to the questions travelers ask most.</h2>
+          <p className='mx-auto max-w-2xl text-slate-400'>Everything you need to know about booking, pricing, cancellations, and support before you travel.</p>
         </div>
 
-        <div className='h-[85%] w-screen p-10  flex  flex-wrap justify-evenly gap-5 items-center '>
-          {/* 1 */}
-          <div className='h-[27%] w-1/4 border border-gray-400 rounded-2xl '>
-            <div className='flex justify-between'>
-              <p className='text-black ml-2 mt-2 font-bold'>How do I book a train ticket? </p>
-              <a href="" className='text-black font-bold text-2xl  mr-5'>+</a>
-            </div>
-            <p className='text-black p-2'>You can book a train ticket by selecting your departure and destination stations, choosing your travel date, and confirming your seat preference. </p>
-          </div>
-
-
-          {/* 2 */}
-          <div className='h-[27%] w-1/4 border border-gray-400 rounded-2xl '>
-            <div className='flex justify-between'>
-              <p className='text-black ml-2 mt-2 font-bold'>Can I cancel or modify my booking? </p>
-              <a href="" className='text-black font-bold text-2xl  mr-5'>+</a>
-            </div>
-            <p className='text-black p-2'>Yes, you can cancel or modify your booking through your account dashboard. Please note that cancellation fees and modification policies may apply depending on the provider. </p>
-          </div>
-
-          {/* 3 */}
-          <div className='h-[27%] w-1/4 border border-gray-400 rounded-2xl '>
-            <div className='flex justify-between'>
-              <p className='text-black ml-2 mt-2 font-bold'>What payment methods do you accept?</p>
-              <a href="" className='text-black font-bold text-2xl  mr-5'>+</a>
-            </div>
-            <p className='text-black p-2'>We accept various payment methods, including credit/debit cards, net banking, and popular digital wallets. All transactions are secure and encrypted. </p>
-          </div>
-
-          {/* 4 */}
-          <div className='h-[27%] w-1/4 border border-gray-400 rounded-2xl '>
-            <div className='flex justify-between'>
-              <p className='text-black ml-2 mt-2 font-bold'>How do I choose the best hotel for my stay? </p>
-              <a href="" className='text-black font-bold text-2xl  mr-5'>+</a>
-            </div>
-            <p className='text-black p-2'>You can filter hotels based on location, price range, amenities, and guest ratings. We provide detailed reviews and ratings to help you make an informed decision. </p>
-          </div>
-
-          {/* 5 */}
-          <div className='h-[27%] w-1/4 border border-gray-400 rounded-2xl '>
-            <div className='flex justify-between'>
-              <p className='text-black ml-2 mt-2 font-bold'>Are there any discounts or offers available? </p>
-              <a href="" className='text-black font-bold text-2xl  mr-5'>+</a>
-            </div>
-            <p className='text-black p-2'>Yes, we regularly offer discounts, seasonal promotions, and special deals. Be sure to check our Offers section for the latest updates. </p>
-          </div>
-
-          {/* 6 */}
-          <div className='h-[27%] w-1/4 border border-gray-400 rounded-2xl '>
-            <div className='flex justify-between'>
-              <p className='text-black ml-2 mt-2 font-bold'>How do I book a cab? </p>
-              <a href="" className='text-black font-bold text-2xl  mr-5'>+</a>
-            </div>
-            <p className='text-black p-2'>To book a cab, enter your pickup location and destination, select the type of cab, and confirm your booking. You’ll get real-time updates on your ride. </p>
-          </div>
-
-          {/* 7 */}
-          <div className='h-[27%] w-1/4 border border-gray-400 rounded-2xl '>
-            <div className='flex justify-between'>
-              <p className='text-black ml-2 mt-2 font-bold'>Is my personal information secure? </p>
-              <a href="" className='text-black font-bold text-2xl  mr-5'>+</a>
-            </div>
-            <p className='text-black p-2'>Absolutely! We prioritize your privacy and use advanced encryption protocols to keep your data safe. </p>
-          </div>
-
-          {/* 8 */}
-          <div className='h-[27%] w-1/4 border border-gray-400 rounded-2xl '>
-            <div className='flex justify-between'>
-              <p className='text-black ml-2 mt-2 font-bold'>Can I book multiple services in one go? </p>
-              <a href="" className='text-black font-bold text-2xl  mr-5'>+</a>
-            </div>
-            <p className='text-black p-2'>Yes, you can bundle services such as flights, hotels, and cabs into a single booking for convenience and potential savings. </p>
-          </div>
-
-          {/* 9 */}
-          <div className='h-[27%] w-1/4 border border-gray-400 rounded-2xl '>
-            <div className='flex justify-between'>
-              <p className='text-black ml-2 mt-2 font-bold'>What should I do if I face an issue with my booking? </p>
-              <a href="" className='text-black font-bold text-2xl  mr-5'>+</a>
-            </div>
-            <p className='text-black p-2'>If you encounter any issues, you can reach out to our customer support team through live chat, email, or phone. We’re here to help you 24/7. </p>
-          </div>
-
+        <div className='grid gap-4 md:grid-cols-2 xl:grid-cols-3'>
+          {faqItems.map((item, index) => {
+            const isOpen = openIndex === index
+            return (
+              <button
+                key={item.question}
+                type='button'
+                onClick={() => setOpenIndex(isOpen ? null : index)}
+                className='group overflow-hidden rounded-3xl border border-slate-800 bg-slate-950/90 p-6 text-left shadow-lg transition hover:border-cyan-400'
+                aria-expanded={isOpen}
+              >
+                <div className='flex items-start justify-between gap-4'>
+                  <span className='text-lg font-semibold text-slate-100'>{item.question}</span>
+                  <span className='text-xl text-cyan-300 transition group-hover:text-cyan-200'>
+                    {isOpen ? '−' : '+'}
+                  </span>
+                </div>
+                {isOpen && <p className='mt-4 text-slate-400'>{item.answer}</p>}
+              </button>
+            )
+          })}
         </div>
       </div>
-    </>
+    </section>
   )
 }
 

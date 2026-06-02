@@ -1,63 +1,54 @@
-import React from "react";
+import React from 'react'
 
 const ContactUs = () => {
   return (
-    <div className="h-screen px-10 flex items-center  justify-center gap-30">
+    <section className='min-h-screen bg-slate-950 py-16 text-slate-100'>
+      <div className='mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-2 md:items-center'>
+        <div className='space-y-6'>
+          <p className='text-sm uppercase tracking-[0.3em] text-cyan-300'>Contact</p>
+          <h1 className='text-4xl font-semibold sm:text-5xl'>Let's plan your next great trip.</h1>
+          <p className='max-w-xl text-slate-400'>Reach out to our travel team for personalized itineraries, group bookings, or special assistance. We make it easy to create a seamless experience from inquiry to arrival.</p>
+          <div className='space-y-4 rounded-3xl border border-slate-800 bg-slate-900/70 p-6'>
+            <div>
+              <p className='text-sm text-slate-400'>Phone</p>
+              <p className='text-lg font-medium text-slate-100'>+91 1800 123 456</p>
+            </div>
+            <div>
+              <p className='text-sm text-slate-400'>Email</p>
+              <p className='text-lg font-medium text-slate-100'>hello@globaltripmasters.com</p>
+            </div>
+            <div>
+              <p className='text-sm text-slate-400'>Office</p>
+              <p className='text-lg font-medium text-slate-100'>Mumbai, India</p>
+            </div>
+          </div>
+        </div>
 
-     
-      <div className="relative w-[40%] h-[85%] flex justify-center items-center">
-        <img
-          className="h-full w-full rounded-2xl object-cover"
-          src="/images/CU1.jpg"
-          alt="Contact"
-        />
-
-        {/* <h1 className="absolute bottom-8 left-8 text-white text-5xl font-bold drop-shadow-lg">
-          Get in Touch
-        </h1> */}
+        <div className='rounded-3xl border border-slate-800 bg-slate-900/70 p-8 shadow-xl shadow-cyan-500/10'>
+          <h2 className='mb-6 text-3xl font-semibold text-slate-100'>Send us a message</h2>
+          <form className='grid gap-4'>
+            <label className='space-y-2 text-sm text-slate-300'>
+              Name
+              <input type='text' placeholder='Your name' className='w-full rounded-2xl border border-slate-700 bg-slate-950/80 px-4 py-3 text-slate-100 outline-none transition focus:border-cyan-400' />
+            </label>
+            <label className='space-y-2 text-sm text-slate-300'>
+              Email
+              <input type='email' placeholder='your@email.com' className='w-full rounded-2xl border border-slate-700 bg-slate-950/80 px-4 py-3 text-slate-100 outline-none transition focus:border-cyan-400' />
+            </label>
+            <label className='space-y-2 text-sm text-slate-300'>
+              Subject
+              <input type='text' placeholder='How can we help?' className='w-full rounded-2xl border border-slate-700 bg-slate-950/80 px-4 py-3 text-slate-100 outline-none transition focus:border-cyan-400' />
+            </label>
+            <label className='space-y-2 text-sm text-slate-300'>
+              Message
+              <textarea rows='5' placeholder='Tell us about your trip' className='w-full rounded-2xl border border-slate-700 bg-slate-950/80 px-4 py-3 text-slate-100 outline-none transition focus:border-cyan-400'></textarea>
+            </label>
+            <button type='submit' className='rounded-2xl bg-cyan-500 px-6 py-3 font-semibold text-slate-950 transition hover:bg-cyan-400'>Send Message</button>
+          </form>
+        </div>
       </div>
+    </section>
+  )
+}
 
-
-      <div className="flex flex-col items-center justify-center p-4 w-[40%] bg-white rounded-xl shadow-lg">
-        <h2 className="text-black text-3xl font-semibold mb-6">
-          Contact Us
-        </h2>
-
-        <form className="flex flex-col gap-4 w-full max-w-md text-black">
-          <input
-            type="text"
-            placeholder="Name"
-            className="border border-gray-300 rounded-lg p-3 focus:outline-none focus:border-blue-500"
-          />
-
-          <input
-            type="email"
-            placeholder="Email"
-            className="border border-gray-300 rounded-lg p-3 focus:outline-none focus:border-blue-500"
-          />
-
-          <input
-            type="text"
-            placeholder="Subject"
-            className="border border-gray-300 rounded-lg p-3 focus:outline-none focus:border-blue-500"
-          />
-
-          <textarea
-            rows="5"
-            placeholder="Message"
-            className="border border-gray-300 rounded-lg p-3 focus:outline-none focus:border-blue-500"
-          ></textarea>
-
-          <button
-            type="submit"
-            className="bg-blue-600 text-white p-3 rounded-lg hover:bg-blue-700 transition-all"
-          >
-            Submit
-          </button>
-        </form>
-      </div>
-    </div>
-  );
-};
-
-export default ContactUs;
+export default ContactUs

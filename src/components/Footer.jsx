@@ -3,63 +3,62 @@ import { Link } from 'react-router-dom'
 
 const Footer = () => {
   return (
-    <div className="w-full p-10 bg-white">
-
-      <div className="border border-black rounded-2xl p-10 flex justify-between gap-10">
-
-
-        <div className="w-1/2">
-          <img
-            src="/images/logo.png"
-            alt="Logo"
-            className="h-20 w-20 object-contain mb-6"
-          />
-
-          <h4 className="text-black font-bold">Address</h4>
-          <p className="text-black mb-4">Address of the organization</p>
-
-          <h4 className="text-black font-bold">Contact</h4>
-          <p className="text-black">1800123456 - 1800123456</p>
+    <footer className='border-t border-slate-800/80 bg-slate-950/95 text-slate-300'>
+      <div className='mx-auto flex max-w-7xl flex-col gap-10 px-5 py-12 md:flex-row md:items-start md:justify-between'>
+        <div className='max-w-xl space-y-4'>
+          <div className='flex items-center gap-3'>
+            <img src='/images/logo.png' alt='Logo' className='h-12 w-12 rounded-lg object-cover' />
+            <div>
+              <p className='text-sm uppercase tracking-[0.2em] text-cyan-300'>GlobalTripMasters</p>
+              <p className='text-lg font-semibold text-slate-100'>Travel made easy</p>
+            </div>
+          </div>
+          <p className='text-slate-400'>
+            Plan your next trip with confidence. Book flights, trains, cabs and hotels in one place, with clear pricing and friendly support.
+          </p>
+          <div>
+            <p className='text-sm font-semibold text-slate-100'>Address</p>
+            <p className='text-sm text-slate-400'>123 Travel Avenue, Mumbai, India</p>
+          </div>
+          <div>
+            <p className='text-sm font-semibold text-slate-100'>Contact</p>
+            <p className='text-sm text-slate-400'>+91 1800 123 456</p>
+          </div>
         </div>
 
-
-        <div className="w-1/2 flex justify-end gap-20">
-
-          <div>
-            <Link to="/"><h4 className="text-black font-semibold mt-2">Home</h4></Link>
-            <Link to="/About-us"><h4 className="text-black font-semibold mt-2">About Us</h4></Link>
-            <Link to="#"><h4 className="text-black font-semibold mt-2">Services</h4></Link>
-            <Link to="/contact-us"><h4 className="text-black font-semibold mt-2">Contact</h4></Link>
-            <Link to="#"><h4 className="text-black font-semibold mt-2">Flight</h4></Link>
+        <div className='grid grid-cols-2 gap-8 sm:grid-cols-3'>
+          <div className='space-y-3'>
+            <h4 className='text-sm font-semibold text-slate-100'>Company</h4>
+            <Link to='/' className='block text-sm text-slate-400 transition hover:text-cyan-300'>Home</Link>
+            <Link to='/about-us' className='block text-sm text-slate-400 transition hover:text-cyan-300'>About Us</Link>
+            <Link to='/contact-us' className='block text-sm text-slate-400 transition hover:text-cyan-300'>Contact</Link>
           </div>
-
-          <div>
-            <Link to="#"><h4 className="text-black font-semibold mt-2">Trains</h4></Link>
-            <Link to="#"><h4 className="text-black font-semibold mt-2">Cabs</h4></Link>
-            <Link to="#"><h4 className="text-black font-semibold mt-2">Hotels</h4></Link>
-            <Link to="#"><h4 className="text-black font-semibold mt-2">Privacy</h4></Link>
-            <Link to="#"><h4 className="text-black font-semibold mt-2">Careers</h4></Link>
+          <div className='space-y-3'>
+            <h4 className='text-sm font-semibold text-slate-100'>Explore</h4>
+            <Link to='/rent-car' className='block text-sm text-slate-400 transition hover:text-cyan-300'>Rent a Car</Link>
+            <Link to='/domestic-tour' className='block text-sm text-slate-400 transition hover:text-cyan-300'>Domestic Tours</Link>
+            <Link to='/international-tour' className='block text-sm text-slate-400 transition hover:text-cyan-300'>International Tours</Link>
           </div>
-
+          <div className='space-y-3'>
+            <h4 className='text-sm font-semibold text-slate-100'>Support</h4>
+            <Link to='#' className='block text-sm text-slate-400 transition hover:text-cyan-300'>Privacy Policy</Link>
+            <Link to='#' className='block text-sm text-slate-400 transition hover:text-cyan-300'>Terms of Service</Link>
+            <Link to='#' className='block text-sm text-slate-400 transition hover:text-cyan-300'>FAQ</Link>
+          </div>
         </div>
-
       </div>
 
-
-     <div className='flex gap-140 px-2'>
-       <div className="w-1/2">
-        <h4 className="text-black text-sm ">© 2025 GlobalTripMaster.All rights reserved</h4>
+      <div className='border-t border-slate-800/70 bg-slate-950/95 py-4'>
+        <div className='mx-auto flex max-w-7xl flex-col gap-4 px-5 text-sm text-slate-500 md:flex-row md:items-center md:justify-between'>
+          <p>© 2026 GlobalTripMasters. All rights reserved.</p>
+          <div className='flex flex-wrap gap-4'>
+            <Link to='#' className='transition hover:text-cyan-300'>Privacy policy</Link>
+            <Link to='#' className='transition hover:text-cyan-300'>Terms of Service</Link>
+            <Link to='#' className='transition hover:text-cyan-300'>Cookie settings</Link>
+          </div>
+        </div>
       </div>
-
-        <div className="w-1/2 flex  text-sm gap-5 ">
-        <Link to="#"><h4 className="text-black text-sm pl-5">Privacy policy</h4></Link>
-        <Link to="#"><h4 className="text-black text-sm pl-5">Terms of Service</h4></Link>
-        <Link to="#"><h4 className="text-black text-sm pl-5">Cookie setting</h4></Link>
-      </div>
-     </div>
-
-
-    </div>
+    </footer>
   )
 }
 

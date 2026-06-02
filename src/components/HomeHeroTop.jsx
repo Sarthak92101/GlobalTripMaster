@@ -2,22 +2,23 @@ import React from 'react'
 
 const HomeHeroTop = () => {
   return (
-    <div className='w-screen h-screen relative'>
+    <div className='w-screen h-screen relative bg-slate-950'>
       <img
-        src="/images/CU6.jpg"
+        src="/images/CU1.jpg"
         alt="Travel"
-        className='h-full w-full object-cover contrast-75 brightness-50'
+        className='h-full w-full object-cover brightness-50'
       />
-      <div className='absolute inset-0 flex flex-col items-center justify-center gap-6 text-center'>
-        <h2 className='text-orange-300 text-7xl px-6 py-3'>
-          <b>Explore the world with us</b>
+      <div className='absolute inset-0 bg-slate-950/70' />
+      <div className='absolute inset-0 flex flex-col items-center justify-center gap-6 text-center px-4'>
+        <h2 className='text-cyan-300 text-6xl sm:text-7xl font-semibold leading-tight'>
+          Explore the world with us
         </h2>
-        <p className=' bg-opacity-50 px-4 py-2 max-w-xl text-orange-200'>
+        <p className='max-w-2xl rounded-3xl border border-cyan-400/20 bg-slate-900/70 px-6 py-4 text-slate-200 shadow-lg shadow-slate-950/40'>
           Find your next adventure. Search flights, trains, cabs, and hotels all in one place.
         </p>
-        <div className=' p-2 flex gap-4'>
-          <button className='border-[1px] rounded-[6px] bg-white text-black p-2 hover:bg-orange-200'>Search now</button>
-          <button className='border-[1px] rounded-[6px] bg-transparent bg-white text-black p-2 hover:bg-orange-200'>learn more</button>
+        <div className='flex flex-col gap-4 sm:flex-row'>
+          <button className='rounded-2xl bg-cyan-500 px-6 py-3 text-slate-950 font-semibold transition hover:bg-cyan-400'>Search now</button>
+          <button className='rounded-2xl border border-cyan-500 bg-transparent px-6 py-3 text-cyan-300 transition hover:bg-cyan-500/10'>Learn more</button>
         </div>
       </div>
     </div>

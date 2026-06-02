@@ -1,164 +1,92 @@
 import React from 'react'
-import { Link } from "react-router-dom";
-
+import { Link } from 'react-router-dom'
 
 const HomeHeroThree = () => {
   return (
     <>
-      <div className='w-screen bg-white h-screen'>
-        <div className='w-full h-[35%] flex flex-col justify-center items-center p-10'>
-          <p className='mt-10 text-gray-600'>Destination</p>
-          <h2 className='text-5xl mt-5 text-gray-600'>Where to go next</h2>
-          <p className='mt-5 text-xl text-gray-600'>Discover the world's most beautiful Places</p>
-        </div>
+      <section className='w-screen bg-slate-950 text-slate-100'>
+        <div className='mx-auto flex min-h-[80vh] max-w-7xl flex-col items-center justify-center gap-8 px-6 py-16 text-center md:px-10'>
+          <p className='text-sm uppercase tracking-[0.3em] text-cyan-300'>Destination</p>
+          <h2 className='text-5xl font-semibold'>Where to go next</h2>
+          <p className='max-w-3xl text-lg text-slate-400'>Discover the world's most beautiful places with journeys designed around comfort and discovery.</p>
 
-        <div className='w-full h-[65%] flex justify-evenly  py-10'>
-          <div>
-            <p className='mt-10 text-gray-600'>Destination</p>
-            <h2 className='text-5xl mt-5 text-gray-600'>Popular destination await</h2>
-            <p className='mt-5 text-xl text-gray-600 leading-relaxed'>From mountain peaks to sandy shores, find your ideal escape <br />
-              Each destination offers something unique for the traveler
-              seeking new horizons.
-            </p>
+          <div className='grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-center'>
+            <div className='space-y-6 text-left'>
+              <p className='text-cyan-300 uppercase tracking-[0.3em] text-sm'>Popular destinations</p>
+              <h3 className='text-4xl font-semibold text-slate-100'>Popular destinations await</h3>
+              <p className='text-slate-400 text-lg leading-relaxed'>From mountain peaks to sandy shores, find your ideal escape with curated routes built for unforgettable travel experiences.</p>
+              <div className='flex flex-wrap gap-4'>
+                <button className='rounded-2xl bg-cyan-500 px-6 py-3 font-semibold text-slate-950 transition hover:bg-cyan-400'>Explore destinations</button>
+                <button className='rounded-2xl border border-cyan-500 px-6 py-3 text-slate-100 transition hover:bg-slate-800/80'>View packages</button>
+              </div>
+            </div>
+            <img src='/images/CU7.jpg' alt='Popular destination' className='w-full rounded-3xl object-cover shadow-2xl shadow-black/50' />
           </div>
-          <img src="/images/CU7.jpg" alt="" className='w-[30%] object-cover rounded-2xl shadow-lg' />
         </div>
+      </section>
 
-      </div>
+      <section className='w-screen bg-slate-900 text-slate-100'>
+        <div className='mx-auto flex min-h-[80vh] max-w-7xl flex-col gap-10 px-6 py-16 md:px-10'>
+          <div className='text-center'>
+            <p className='text-sm uppercase tracking-[0.3em] text-cyan-300'>Process</p>
+            <h2 className='mt-4 text-5xl font-semibold'>Three simple steps</h2>
+            <p className='mt-4 max-w-3xl text-lg text-slate-400 mx-auto'>Travel planning made straightforward, from search to booking to departure.</p>
+          </div>
 
-
-      <div className='w-screen bg-white h-screen'>
-        <div className='w-full h-[35%] flex flex-col justify-center items-center p-10'>
-          <p className='mt-10 text-gray-600'>Process</p>
-          <h2 className='text-5xl mt-5 text-gray-600'>Three simple steps</h2>
-          <p className='mt-5 text-xl text-gray-600'>Travel planning made straightforward</p>
-        </div>
-
-
-        <div className='w-full h-[65%] px-[30px] flex items-center justify-evenly gap-10'>
-
-          <div className='h-[70%] w-[46%] rounded-2xl border border-blue-900 overflow-hidden flex justify-between cursor-pointer hover:scale-105 transition-all'>
-
-            {/* Text Section */}
-            <div className='p-6 mt-20 text-black space-y-3'>
-              <p className='text-sm font-semibold'>Step One</p>
-
-              <h1 className='text-3xl font-bold leading-tight'>
-                Search
-              </h1>
-
-              <p className='text-sm'>
-                Tell us where and when you want to go
-              </p>
-
-              <p className='mt-4 font-medium cursor-pointer flex items-center gap-1 hover:gap-2 transition-all'>
-                Next <i className="ri-arrow-right-s-line text-lg"></i>
-              </p>
+          <div className='grid gap-8 lg:grid-cols-[1.3fr_0.7fr]'>
+            <div className='rounded-3xl border border-cyan-500/20 bg-slate-950/90 p-8 shadow-2xl shadow-black/40 transition hover:-translate-y-1'>
+              <div className='space-y-6'>
+                <p className='text-sm uppercase tracking-[0.3em] text-cyan-300'>Step One</p>
+                <h3 className='text-3xl font-bold text-slate-100'>Search</h3>
+                <p className='text-slate-400'>Tell us where and when you want to go.</p>
+                <button className='mt-4 inline-flex items-center gap-2 rounded-2xl bg-cyan-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400'>Next <i className='ri-arrow-right-s-line text-lg' /></button>
+              </div>
+              <img src='/images/CU8.jpg' className='mt-8 w-full rounded-3xl object-cover' alt='search step' />
             </div>
 
-            {/* Image */}
-            <img
-              src="/images/CU8.jpg"
-              className="w-[50%] h-full object-cover"
-              alt="flight"
-            />
-          </div>
-
-
-          <div className='h-[70%] w-[23%] rounded-2xl border border-blue-900 overflow-hidden flex flex-col cursor-pointer hover:scale-105 transition-all'>
-
-            {/* Text Section */}
-            <div className='p-6 text-black space-y-3'>
-              <p className='text-sm font-semibold'>Step Two</p>
-
-              <h1 className='text-3xl font-bold leading-tight'>
-                Book
-              </h1>
-
-              <p className='text-sm opacity-80'>
-                Choose your option and secure your booking
-              </p>
-
-              <p className='mt-4 font-medium cursor-pointer flex items-center gap-1 hover:gap-2 transition-all'>
-                Next <i className="ri-arrow-right-s-line text-lg"></i>
-              </p>
+            <div className='grid gap-6'>
+              <div className='rounded-3xl border border-cyan-500/20 bg-slate-950/90 p-6 shadow-2xl shadow-black/20 transition hover:-translate-y-1'>
+                <p className='text-sm uppercase tracking-[0.3em] text-cyan-300'>Step Two</p>
+                <h3 className='mt-3 text-3xl font-bold text-slate-100'>Book</h3>
+                <p className='mt-3 text-slate-400'>Choose your option and secure your booking.</p>
+                <div className='mt-6 flex items-center justify-between'>
+                  <button className='rounded-2xl bg-slate-800 px-4 py-3 text-sm font-semibold text-slate-100 transition hover:bg-slate-700'>Next</button>
+                  <img src='/images/CU9.jpg' className='h-44 w-28 rounded-3xl object-cover' alt='book step' />
+                </div>
+              </div>
+              <div className='rounded-3xl border border-cyan-500/20 bg-slate-950/90 p-6 shadow-2xl shadow-black/20 transition hover:-translate-y-1'>
+                <p className='text-sm uppercase tracking-[0.3em] text-cyan-300'>Step Three</p>
+                <h3 className='mt-3 text-3xl font-bold text-slate-100'>Travel</h3>
+                <p className='mt-3 text-slate-400'>Pack your bags and enjoy your journey.</p>
+                <div className='mt-6 flex items-center justify-between'>
+                  <button className='rounded-2xl bg-slate-800 px-4 py-3 text-sm font-semibold text-slate-100 transition hover:bg-slate-700'>Done</button>
+                  <img src='/images/CU10.jpg' className='h-44 w-28 rounded-3xl object-cover' alt='travel step' />
+                </div>
+              </div>
             </div>
-
-            {/* Image */}
-            <img
-              src="/images/CU9.jpg"
-              className="w-full h-[190px] object-cover"
-              alt="flight"
-            />
           </div>
+        </div>
+      </section>
 
-          <div className='h-[70%] w-[23%] rounded-2xl border border-blue-900 overflow-hidden flex flex-col cursor-pointer hover:scale-105 transition-all'>
-
-            {/* Text Section */}
-            <div className='p-6 text-black space-y-3'>
-              <p className='text-sm font-semibold'>Step Three</p>
-
-              <h1 className='text-3xl font-bold leading-tight'>
-                Travel
-              </h1>
-
-              <p className='text-sm opacity-80'>
-                Pack your bags and enjoy your journey
-              </p>
-
-              <p className='mt-4 font-medium cursor-pointer flex items-center gap-1 hover:gap-2 transition-all'>
-                Done <i className="ri-arrow-right-s-line text-lg"></i>
-              </p>
+      <section className='w-screen bg-slate-950 text-slate-100'>
+        <div className='mx-auto flex min-h-[80vh] max-w-7xl flex-col gap-10 px-6 py-16 md:px-10 lg:flex-row lg:items-center lg:justify-between'>
+          <div className='space-y-6 lg:max-w-2xl'>
+            <p className='text-sm uppercase tracking-[0.3em] text-cyan-300'>Story</p>
+            <h2 className='text-4xl font-semibold'>Connecting travelers with the world.</h2>
+            <p className='text-slate-400 text-lg leading-relaxed'>GlobalTripMasters was founded on the belief that travel booking should be simple, transparent, and reliable. We bring flights, trains, cabs, and hotels together so your journey is planned in minutes.</p>
+            <div className='flex flex-wrap gap-4'>
+              <Link to='/contact-us'>
+                <button className='rounded-2xl bg-cyan-500 px-6 py-3 font-semibold text-slate-950 transition hover:bg-cyan-400'>Contact us</button>
+              </Link>
+              <Link to='/about-us'>
+                <button className='rounded-2xl border border-cyan-500 px-6 py-3 text-slate-100 transition hover:bg-cyan-500/10'>Learn more</button>
+              </Link>
             </div>
-
-            {/* Image */}
-            <img
-              src="/images/CU10.jpg"
-              className="w-full h-[190px] object-cover"
-              alt="flight"
-            />
           </div>
-
-
+          <img src='/images/CU11.jpg' alt='Mission image' className='w-full rounded-3xl object-cover shadow-2xl shadow-black/40 lg:w-[44%]' />
         </div>
-
-
-      </div>
-
-
-      <div className='w-screen bg-white h-screen '>
-        <div className='w-full h-[35%] flex flex-col justify-center items-center p-10'>
-          <p className='mt-10 text-gray-600'>Story</p>
-          <h2 className='text-5xl mt-5 text-gray-600'>Where to go next</h2>
-          <p className='mt-5 text-xl text-gray-600'>we beleibe everyone deserves seamless travel</p>
-        </div>
-
-        <div className='w-full h-[65%] flex justify-evenly  py-10'>
-          <div>
-            <p className='mt-10 text-gray-600'>Mission</p>
-            <h2 className='text-5xl mt-5 text-gray-600'>Connecting travelers with thw world</h2>
-            <p className='mt-5 text-xl text-gray-600 leading-relaxed'>Global trip master was founded on belief that booking travel should be <br /> straightforward, not complicated. we buit a platform that brings flights, <br /> trains,cabs and hotels together so you can plan yur entire journey in minutes.
-            </p>
-            <div className='flex gap-2 border-[1px] rounded-[6px]'>
-              <Link to="/contact-us" ><button className=" font-medium  transition-all hover:bg-black hover:text-white cursor-pointer rounded-[6px]  border-black p-2  text-black">
-              Learn</button>
-            </Link>
-
-            <p className=' font-medium text-black cursor-pointer flex items-center gap-1 hover:gap-2 transition-all'>
-              Discover <i className="ri-arrow-right-s-line text-lg"></i>
-            </p>
-            </div>
-
-          </div>
-          <img src="/images/CU11.jpg" alt="" className='w-[30%] object-cover rounded-2xl shadow-lg' />
-        </div>
-
-      </div>
-
-
-
+      </section>
     </>
-
   )
 }
 
